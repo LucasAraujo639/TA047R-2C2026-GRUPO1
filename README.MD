@@ -3,7 +3,8 @@
 Repositorio del Grupo 1 para la materia **Ciencia de Datos (TA047 - FIUBA)**.
 
 ## Integrantes
-- Nombre y Apellido (Padrón / Mail)
+- Gari Garcia
+- Ekhi Ugarte
 - Lucas Araujo (109867)
 - Nombre y Apellido (Padrón / Mail)
 
